@@ -7,7 +7,9 @@
 ## 설치 및 빌드
 
 ```bash
+git clone https://github.com/iapke486-arch/paper-organizer-mcp.git
 cd paper-organizer-mcp
+
 npm install
 npm run build
 ```
@@ -36,10 +38,14 @@ node build/index.js
 }
 ```
 
+경로 예시:
+- Windows: `C:/Users/YourName/Documents/pke/paper-organizer-mcp/build/index.js`
+- macOS/Linux: `/home/username/projects/paper-organizer-mcp/build/index.js`
+
 ### Claude Code CLI
 
 ```bash
-claude mcp add -- node C:/Users/YourName/Documents/pke/paper-organizer-mcp/build/index.js
+claude mcp add paper-organizer -- node /path/to/paper-organizer-mcp/build/index.js
 ```
 
 ### 연결 확인
